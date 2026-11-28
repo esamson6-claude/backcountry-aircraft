@@ -7849,6 +7849,10 @@
     {
       "date": "2026-11-27",
       "price": 111168
+    },
+    {
+      "date": "2026-11-28",
+      "price": 110824
     }
   ],
   "https://www.controller.com/listing/for-sale/257741673/1979-cessna-u206g-stationair-piston-single-aircraft": [
@@ -9111,6 +9115,12 @@
     {
       "date": "2026-11-25",
       "price": 299500
+    }
+  ],
+  "https://www.controller.com/listing/for-sale/34106583/2022-american-champion-8-gcbc-denali-scout-piston-single-aircraft": [
+    {
+      "date": "2026-11-28",
+      "price": 399500
     }
   ],
   "https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=AMERICAN+CHAMPION&model=7-AC&listing_id=2444177&s-type=aircraft": [
@@ -18125,6 +18135,12 @@
     {
       "date": "2026-10-28",
       "price": 475000
+    }
+  ],
+  "https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=DEHAVILLAND&model=DHC-2+MK+I&listing_id=2462962&s-type=aircraft": [
+    {
+      "date": "2026-11-28",
+      "price": 675000
     }
   ],
   "https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=HELIO&model=H-391B&listing_id=2439248&s-type=aircraft": [
