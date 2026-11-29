@@ -1,16 +1,24 @@
-# New listings — 2026-11-28
+# New listings — 2026-11-29
 
-6 new listings:
+10 new listings:
 
-- **2022 American Champion 8-Gcbc Denali** — $399,500 — 95 TT — Olathe, Kansas — _controller_  
-  https://www.controller.com/listing/for-sale/34106583/2022-american-champion-8-gcbc-denali-scout-piston-single-aircraft
-- **1953 DHC-2 Beaver DHC-2 MK I** — $675,000 — 12292 TT — LLC Kenmore, WA — _trade-a-plane_  
-  https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=DEHAVILLAND&model=DHC-2+MK+I&listing_id=2462962&s-type=aircraft
-- **1975 American Champion Aerobatic Bellanca** — $85,000 —  — Lake In The Hill, IL — _aerotrader_  
-  https://www.aerotrader.com/listing/1975-Bellanca-CITABRIA+7ECA-5042668844
-- **1958 Cessna 172 172** — $59,999 —  —  — _barnstormers_  
-  https://www.barnstormers.com/classified-2080934-1958-Cessna-172.html
-- **2003 Piper PA-18 Super Cub PA-18 Super Cub** — $245,000 —  —  — _barnstormers_  
-  https://www.barnstormers.com/classified-2059161-2003-Super-Cub-0-360.html
-- **2021 Zenith Zenith** — $109,900 —  —  — _barnstormers_  
-  https://www.barnstormers.com/classified-2068791-2021-Zenith-CH801-STOL.html
+- **1975 American Champion Aerobatic DECATHLON 8KCAB** — $130,000 — 2445 TT — Marysville, CA — _trade-a-plane_  
+  https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=BELLANCA&model=DECATHLON+8KCAB&listing_id=2454727&s-type=aircraft
+- **1972 American Champion Aerobatic CITABRIA 7ECA** — $65,000 — 2982 TT — Vincent Russo Morgantown, WV — _trade-a-plane_  
+  https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=BELLANCA&model=CITABRIA+7ECA&listing_id=2452743&s-type=aircraft
+- **1979 American Champion Aerobatic CITABRIA 7GCBC** — $105,000 — 3365 TT —  — _trade-a-plane_  
+  https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=BELLANCA&model=CITABRIA+7GCBC&listing_id=2459016&s-type=aircraft
+- **1975 American Champion Aerobatic CITABRIA 7ECA** — $85,000 — 1875 TT — In The Hill, IL — _trade-a-plane_  
+  https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=BELLANCA&model=CITABRIA+7ECA&listing_id=2461559&s-type=aircraft
+- **1973 American Champion Aerobatic CITABRIA 7ECA** — $59,900 — 3671 TT —  — _trade-a-plane_  
+  https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=BELLANCA&model=CITABRIA+7ECA&listing_id=2455908&s-type=aircraft
+- **1975 American Champion Aerobatic DECATHLON 8KCAB** — price n/a — 1385 TT —  — _trade-a-plane_  
+  https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=BELLANCA&model=DECATHLON+8KCAB&listing_id=2460398&s-type=aircraft
+- **1958 Cessna 172 172** — $59,999 — 4775 TT — Ken Schmick Fonddulac, WI — _trade-a-plane_  
+  https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=CESSNA&model=172&listing_id=2462019&s-type=aircraft
+- **1967 Cessna 172 172** — price n/a —  —  — _barnstormers_  
+  https://www.barnstormers.com/adclick.php?type=featured_category_clicks&id=1955321&adtitle=1967-C172-H-Skyhawks
+- **? Cessna 180 180** — $220,000 —  —  — _barnstormers_  
+  https://www.barnstormers.com/classified-2063560-Cyclone-180-for-sale.html
+- **? Aerobatic LaserJudy Monosport** — price n/a —  —  — _barnstormers_  
+  https://www.barnstormers.com/adclick.php?type=featured_category_clicks&id=2086159&adtitle=LaserJudy-Monosport
