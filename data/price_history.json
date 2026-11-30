@@ -635,6 +635,10 @@
     {
       "date": "2026-11-23",
       "price": 107500
+    },
+    {
+      "date": "2026-11-30",
+      "price": 104900
     }
   ],
   "https://www.aerotrader.com/listing/1969-Cessna-172+SKYHAWK-5041247857": [
@@ -663,6 +667,10 @@
     {
       "date": "2026-11-01",
       "price": 99500
+    },
+    {
+      "date": "2026-11-30",
+      "price": 95000
     }
   ],
   "https://www.aerotrader.com/listing/1970-Cessna-206-5042132039": [
@@ -3321,6 +3329,10 @@
     {
       "date": "2026-09-27",
       "price": 86000
+    },
+    {
+      "date": "2026-11-30",
+      "price": 84000
     }
   ],
   "https://www.barnstormers.com/classified-2074987-Murphy-Rebel-Kit.html": [
@@ -3409,6 +3421,10 @@
     {
       "date": "2026-10-01",
       "price": 35000
+    },
+    {
+      "date": "2026-11-30",
+      "price": 32000
     }
   ],
   "https://www.barnstormers.com/classified-2075811-Extra-330-Sc-worldwide.html": [
@@ -3663,6 +3679,10 @@
     {
       "date": "2026-11-23",
       "price": 64500
+    },
+    {
+      "date": "2026-11-30",
+      "price": 63500
     }
   ],
   "https://www.barnstormers.com/classified-2078637-1978-WACO-Great-Lakes-2T-1A-2.html": [
@@ -4177,6 +4197,10 @@
     {
       "date": "2026-11-16",
       "price": 65000
+    },
+    {
+      "date": "2026-11-30",
+      "price": 60000
     }
   ],
   "https://www.barnstormers.com/classified-2082756-Zenith-CH750-STOL.html": [
@@ -4307,6 +4331,10 @@
     {
       "date": "2026-11-17",
       "price": 145000
+    },
+    {
+      "date": "2026-11-30",
+      "price": 135000
     }
   ],
   "https://www.barnstormers.com/classified-2084194-1946-AERONCA-CHAMP.html": [
@@ -4441,6 +4469,18 @@
     {
       "date": "2026-11-26",
       "price": 75000
+    }
+  ],
+  "https://www.barnstormers.com/classified-2086405-Maule-MXT-7-180A.html": [
+    {
+      "date": "2026-11-30",
+      "price": 130000
+    }
+  ],
+  "https://www.barnstormers.com/classified-2086408-ZLIN-142C-93-Rare-Opportunity.html": [
+    {
+      "date": "2026-11-30",
+      "price": 35000
     }
   ],
   "https://www.controller.com/listing/for-sale/216621537/2014-aviat-husky-a-1c-200-piston-single-aircraft": [
@@ -7857,6 +7897,10 @@
     {
       "date": "2026-11-29",
       "price": 110843
+    },
+    {
+      "date": "2026-11-30",
+      "price": 110539
     }
   ],
   "https://www.controller.com/listing/for-sale/257741673/1979-cessna-u206g-stationair-piston-single-aircraft": [
@@ -9223,6 +9267,10 @@
     {
       "date": "2026-10-23",
       "price": 56500
+    },
+    {
+      "date": "2026-11-30",
+      "price": 45000
     }
   ],
   "https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=AMERICAN+CHAMPION&model=7-ECA+%28PRE+1995%29&listing_id=2461421&s-type=aircraft": [
@@ -11689,6 +11737,10 @@
     {
       "date": "2026-11-24",
       "price": 107500
+    },
+    {
+      "date": "2026-11-30",
+      "price": 104900
     }
   ],
   "https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=CESSNA&model=172+SKYHAWK&listing_id=2462069&s-type=aircraft": [
@@ -11717,6 +11769,10 @@
     {
       "date": "2026-11-24",
       "price": 320000
+    },
+    {
+      "date": "2026-11-30",
+      "price": 295000
     }
   ],
   "https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=CESSNA&model=172+SKYHAWK&listing_id=2462519&s-type=aircraft": [
@@ -12003,6 +12059,10 @@
     {
       "date": "2026-10-29",
       "price": 94900
+    },
+    {
+      "date": "2026-11-30",
+      "price": 90155
     }
   ],
   "https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=CESSNA&model=172D+SKYHAWK&listing_id=2445493&s-type=aircraft": [
@@ -13271,6 +13331,10 @@
     {
       "date": "2026-11-01",
       "price": 99500
+    },
+    {
+      "date": "2026-11-30",
+      "price": 95000
     }
   ],
   "https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=CESSNA&model=172L+SKYHAWK&listing_id=2461759&s-type=aircraft": [
@@ -13283,6 +13347,12 @@
     {
       "date": "2026-11-05",
       "price": 120000
+    }
+  ],
+  "https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=CESSNA&model=172L+SKYHAWK&listing_id=2462550&s-type=aircraft": [
+    {
+      "date": "2026-11-30",
+      "price": 159000
     }
   ],
   "https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=CESSNA&model=172M+SKYHAWK&listing_id=2433445&s-type=aircraft": [
@@ -14481,6 +14551,10 @@
     {
       "date": "2026-11-24",
       "price": 195000
+    },
+    {
+      "date": "2026-11-30",
+      "price": 199000
     }
   ],
   "https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=CESSNA&model=172P+SKYHAWK&listing_id=2454649&s-type=aircraft": [
@@ -16829,6 +16903,12 @@
       "price": 124900
     }
   ],
+  "https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=CESSNA&model=R172K+HAWK+XP&listing_id=2462929&s-type=aircraft": [
+    {
+      "date": "2026-11-30",
+      "price": 180000
+    }
+  ],
   "https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=CESSNA&model=T206H+STATIONAIR&listing_id=2409785&s-type=aircraft": [
     {
       "date": "2026-05-31",
@@ -18711,6 +18791,12 @@
     {
       "date": "2026-08-07",
       "price": 125000
+    }
+  ],
+  "https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=MAULE&model=MXT-7-180A&listing_id=2462262&s-type=aircraft": [
+    {
+      "date": "2026-11-30",
+      "price": 130000
     }
   ],
   "https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=MAULE&model=MXT-7-180A&listing_id=2462541&s-type=aircraft": [
