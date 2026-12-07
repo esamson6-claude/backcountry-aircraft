@@ -3425,6 +3425,12 @@
       "price": 69900
     }
   ],
+  "https://www.barnstormers.com/classified-2075410-Waco-Great-Lakes-2T-1A-2.html": [
+    {
+      "date": "2026-12-07",
+      "price": 198000
+    }
+  ],
   "https://www.barnstormers.com/classified-2075572-1953-Cessna-195.html": [
     {
       "date": "2026-09-30",
@@ -4447,6 +4453,10 @@
     {
       "date": "2026-11-26",
       "price": 68000
+    },
+    {
+      "date": "2026-12-07",
+      "price": 66000
     }
   ],
   "https://www.barnstormers.com/classified-2084820-1978-Cessna-172N-Skyhawk-180HP.html": [
@@ -4613,6 +4623,18 @@
       "price": 150000
     }
   ],
+  "https://www.barnstormers.com/classified-2087526-1969-7KCAB-Excellent-Condition.html": [
+    {
+      "date": "2026-12-07",
+      "price": 89500
+    }
+  ],
+  "https://www.barnstormers.com/classified-2087575-1962-172-E-180-Horse-converson.html": [
+    {
+      "date": "2026-12-07",
+      "price": 135000
+    }
+  ],
   "https://www.controller.com/listing/for-sale/216621537/2014-aviat-husky-a-1c-200-piston-single-aircraft": [
     {
       "date": "2026-11-25",
@@ -4629,6 +4651,12 @@
     {
       "date": "2026-09-14",
       "price": 159000
+    }
+  ],
+  "https://www.controller.com/listing/for-sale/227232933/2023-american-champion-8-gcbc-scout-piston-single-aircraft": [
+    {
+      "date": "2026-12-07",
+      "price": 359500
     }
   ],
   "https://www.controller.com/listing/for-sale/231335311/2004-aviat-husky-a-1b-180-piston-single-aircraft": [
@@ -5605,6 +5633,12 @@
     {
       "date": "2026-09-11",
       "price": 250000
+    }
+  ],
+  "https://www.controller.com/listing/for-sale/251753581/2002-american-champion-8-gcbc-scout-piston-single-aircraft": [
+    {
+      "date": "2026-12-07",
+      "price": 279500
     }
   ],
   "https://www.controller.com/listing/for-sale/251786831/1955-piper-super-cub-piston-single-aircraft": [
@@ -8051,6 +8085,10 @@
     {
       "date": "2026-12-06",
       "price": 109644
+    },
+    {
+      "date": "2026-12-07",
+      "price": 109602
     }
   ],
   "https://www.controller.com/listing/for-sale/257741673/1979-cessna-u206g-stationair-piston-single-aircraft": [
@@ -9957,6 +9995,12 @@
       "price": 225000
     }
   ],
+  "https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=AMERICAN+CHAMPION&model=8-KCAB+SUPER+DECATHLON&listing_id=2463199&s-type=aircraft": [
+    {
+      "date": "2026-12-07",
+      "price": 397500
+    }
+  ],
   "https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=AMERICAN+CHAMPION&model=8-KCAB+XTREME+DECATHLON&listing_id=2453843&s-type=aircraft": [
     {
       "date": "2026-05-30",
@@ -10585,6 +10629,12 @@
     {
       "date": "2026-11-18",
       "price": 145000
+    }
+  ],
+  "https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=BOEING%2FSTEARMAN&model=N2S-1&listing_id=2463185&s-type=aircraft": [
+    {
+      "date": "2026-12-07",
+      "price": 79500
     }
   ],
   "https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=BOEING%2FSTEARMAN&model=PT-13+KAYDET&listing_id=2455080&s-type=aircraft": [
@@ -17931,6 +17981,10 @@
     {
       "date": "2026-11-22",
       "price": 370000
+    },
+    {
+      "date": "2026-12-07",
+      "price": 367500
     }
   ],
   "https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=CUBCRAFTERS&model=CARBON+CUB+EX2&listing_id=2456225&s-type=aircraft": [
@@ -18731,6 +18785,12 @@
     {
       "date": "2026-09-03",
       "price": 98000
+    }
+  ],
+  "https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=KITFOX&model=SERIES+5&listing_id=2463079&s-type=aircraft": [
+    {
+      "date": "2026-12-07",
+      "price": 85000
     }
   ],
   "https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=KITFOX&model=SERIES+6&listing_id=2455885&s-type=aircraft": [
