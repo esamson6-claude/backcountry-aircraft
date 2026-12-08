@@ -1,26 +1,28 @@
-# New listings — 2026-12-07
+# New listings — 2026-12-08
 
-11 new listings:
+12 new listings:
 
-- **2025 American Champion Aerobatic 8-KCAB SUPER DECATHLON** — $397,500 — 60 TT —  — _trade-a-plane_  
-  https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=AMERICAN+CHAMPION&model=8-KCAB+SUPER+DECATHLON&listing_id=2463199&s-type=aircraft
-- **2023 American Champion 8-Gcbc Scout** — $359,500 — 90 TT — Olathe, Kansas — _controller_  
-  https://www.controller.com/listing/for-sale/227232933/2023-american-champion-8-gcbc-scout-piston-single-aircraft
-- **2002 American Champion 8-Gcbc Scout** — $279,500 — 1,010 TT — Olathe, Kansas — _controller_  
-  https://www.controller.com/listing/for-sale/251753581/2002-american-champion-8-gcbc-scout-piston-single-aircraft
-- **1969 American Champion Aerobatic 7Kcab Excellent Condition** — $89,500 —  —  — _barnstormers_  
-  https://www.barnstormers.com/classified-2087526-1969-7KCAB-Excellent-Condition.html
-- **1994 Kitfox SERIES 5** — $85,000 — 460 TT — Diego Zuloaga Hollywood, FL — _trade-a-plane_  
-  https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=KITFOX&model=SERIES+5&listing_id=2463079&s-type=aircraft
-- **1979 Cessna 205/206/207 U206G Stationair** — price n/a — 1,750 TT — Brainerd, Minnesota — _controller_  
-  https://www.controller.com/listing/for-sale/256748403/1979-cessna-u206g-stationair-piston-single-aircraft
-- **1940 Stearman N2S-1** — $79,500 — 4485 TT — Brian Vallero Galesburg, IL — _trade-a-plane_  
-  https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=BOEING%2FSTEARMAN&model=N2S-1&listing_id=2463185&s-type=aircraft
-- **1962 Cessna 172 172** — $135,000 —  —  — _barnstormers_  
-  https://www.barnstormers.com/classified-2087575-1962-172-E-180-Horse-converson.html
-- **1978 Cessna 185 185** — $210,000 —  —  — _barnstormers_  
-  https://www.barnstormers.com/classified-2072829-1978-Cessna-A185F-Skywagon.html
-- **? DHC-2 Beaver DHC-2 Beaver** — price n/a —  —  — _barnstormers_  
-  https://www.barnstormers.com/classified-2087658-DHC2-new-style-oil-cooler.html
-- **? Aerobatic Waco Great Lakes 2T-1A-2** — $198,000 —  —  — _barnstormers_  
-  https://www.barnstormers.com/classified-2075410-Waco-Great-Lakes-2T-1A-2.html
+- **1975 American Champion Aerobatic 7GCBC Citabria** — price n/a —  —  — _barnstormers_  
+  https://www.barnstormers.com/adclick.php?type=featured_category_clicks&id=2087744&adtitle=1975-7GCBC-Citabria
+- **1995 American Champion Aerobatic Citabria Explorer 7-Gcbc** — $135,000 —  —  — _barnstormers_  
+  https://www.barnstormers.com/classified-2069799-1995-CITABRIA-EXPLORER-7-GCBC.html
+- **? American Champion Aerobatic Restored Citabria 7Eca** — $39,900 —  —  — _barnstormers_  
+  https://www.barnstormers.com/classified-2008257-Restored-Citabria-7ECA.html
+- **1965 Cessna 180 180H** — price n/a — 2494 TT — AirSpace Auctions Pacific, MO — _trade-a-plane_  
+  https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=CESSNA&model=180H&listing_id=2463205&s-type=aircraft
+- **1946 Stinson 108 108** — $49,000 — 2464 TT — Chris Walline McPherson, KS — _trade-a-plane_  
+  https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=STINSON&model=108&listing_id=2463219&s-type=aircraft
+- **1965 Cessna 172 172 Skyhawk** — $91,900 — 4,085 TT — Greensboro, North Carolina — _controller_  
+  https://www.controller.com/listing/for-sale/262562591/1965-cessna-172-skyhawk-piston-single-aircraft
+- **2017 Cessna 205/206/207 T206H STATIONAIR** — $749,000 — 778 TT — Brian Lugo KDXR, CT — _trade-a-plane_  
+  https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=CESSNA&model=T206H+STATIONAIR&listing_id=2462643&s-type=aircraft
+- **1968 Cessna 205/206/207 206 STATIONAIR** — $271,700 — 2807 TT — Scott Krause Tulsa, OK — _trade-a-plane_  
+  https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=CESSNA&model=206+STATIONAIR&listing_id=2461371&s-type=aircraft
+- **1980 Cessna 172 172** — price n/a —  — East Peoria, IL — _aerotrader_  
+  https://www.aerotrader.com/listing/1980-Cessna-172RG+CUTLASS-5043323997
+- **? Rans Rans** — price n/a —  —  — _barnstormers_  
+  https://www.barnstormers.com/classified-2021084-RANS-S7-GOODIES.html
+- **? Aerobatic Rare Marquart Ma-4 And 5 Plans** — $100 —  —  — _barnstormers_  
+  https://www.barnstormers.com/classified-2087738-RARE-Marquart-MA-4-and-5-Plans.html
+- **1993 Aerobatic Zlin 142 • Only 900 Hrs T** — $50,000 —  —  — _barnstormers_  
+  https://www.barnstormers.com/classified-2086408-1993-ZLIN-142-•-ONLY-900-HRS-T.html
