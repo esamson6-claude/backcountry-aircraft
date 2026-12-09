@@ -2717,6 +2717,7 @@
   "More Info Lantan, FL": null,
   "More Info Leask, SK": null,
   "More Info Lenoir, NC": null,
+  "More Info Mesa, AZ": null,
   "More Info Miami, FL": null,
   "More Info Minooka, IL": null,
   "More Info Mitcham, SA": null,
@@ -2784,6 +2785,10 @@
     -78.0663788
   ],
   "Mulcaire Camp Verde, AZ": null,
+  "Murfreesboro, TN": [
+    35.8460396,
+    -86.3921096
+  ],
   "Murray, KY": [
     36.6106122,
     -88.3021092
@@ -3542,6 +3547,7 @@
     -79.9414313
   ],
   "Robert Rabe Sacramento, CA": null,
+  "Robert Richardson Austin, TX": null,
   "Robert Schwartz Jacksonville, FL": null,
   "Robesonia, PA": [
     40.3517591,
@@ -3566,6 +3572,10 @@
   "Rocky View County, Alberta, Canada": [
     51.3699347,
     -114.014186
+  ],
+  "Roe, Arkansas": [
+    34.6310077,
+    -91.3860209
   ],
   "Ronkonkoma, NY": [
     40.8075225,
@@ -3901,6 +3911,7 @@
     36.1938947,
     -101.1921818
   ],
+  "Spikes Anchorage, AK": null,
   "Spokane, WA": [
     47.6571934,
     -117.42351
