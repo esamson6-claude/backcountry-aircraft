@@ -2951,6 +2951,10 @@
     {
       "date": "2026-09-11",
       "price": 249900
+    },
+    {
+      "date": "2026-12-13",
+      "price": 225000
     }
   ],
   "https://www.barnstormers.com/classified-2071712-1987-PITTS-S2E.html": [
@@ -4737,6 +4741,12 @@
       "price": 7500
     }
   ],
+  "https://www.barnstormers.com/classified-2088510-Pitts.html": [
+    {
+      "date": "2026-12-13",
+      "price": 68000
+    }
+  ],
   "https://www.barnstormers.com/classified-2088532-1973-Cessna-172M-Skyhawk.html": [
     {
       "date": "2026-12-12",
@@ -4759,6 +4769,12 @@
     {
       "date": "2026-12-12",
       "price": 45000
+    }
+  ],
+  "https://www.barnstormers.com/classified-2088721-1998-Maule-MXT-7-180.html": [
+    {
+      "date": "2026-12-13",
+      "price": 149000
     }
   ],
   "https://www.controller.com/listing/for-sale/216621537/2014-aviat-husky-a-1c-200-piston-single-aircraft": [
@@ -8235,6 +8251,10 @@
     {
       "date": "2026-12-12",
       "price": 109209
+    },
+    {
+      "date": "2026-12-13",
+      "price": 109179
     }
   ],
   "https://www.controller.com/listing/for-sale/257741673/1979-cessna-u206g-stationair-piston-single-aircraft": [
@@ -15081,6 +15101,10 @@
     {
       "date": "2026-09-08",
       "price": 280000
+    },
+    {
+      "date": "2026-12-13",
+      "price": 250000
     }
   ],
   "https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=CESSNA&model=172N+SKYHAWK&listing_id=2460501&s-type=aircraft": [
@@ -17579,6 +17603,12 @@
       "price": 499000
     }
   ],
+  "https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=CESSNA&model=A185F&listing_id=2463384&s-type=aircraft": [
+    {
+      "date": "2026-12-13",
+      "price": 415000
+    }
+  ],
   "https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=CESSNA&model=P172D&listing_id=2446668&s-type=aircraft": [
     {
       "date": "2026-05-31",
@@ -19163,6 +19193,12 @@
     {
       "date": "2026-09-22",
       "price": 175000
+    }
+  ],
+  "https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=KITFOX&model=III&listing_id=2462779&s-type=aircraft": [
+    {
+      "date": "2026-12-13",
+      "price": 55000
     }
   ],
   "https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=KITFOX&model=IV&listing_id=2456980&s-type=aircraft": [
