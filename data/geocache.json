@@ -136,6 +136,10 @@
   "Andrew Bonner Decatur, AL": null,
   "Andrew Hartt Millinocket, ME": null,
   "Andy Redley Maryville, TN": null,
+  "Ankeny, Iowa": [
+    41.7320796,
+    -93.605092
+  ],
   "Annie Vogel Middleton, WI": null,
   "Anthony Hoffman Draper, UT": null,
   "Apache Junction, AZ": [
@@ -2076,6 +2080,10 @@
     28.2903286,
     -81.4367788
   ],
+  "Kissimmee, FL": [
+    28.2918995,
+    -81.4075838
+  ],
   "Kissimmee, Florida": [
     28.2918995,
     -81.4075838
@@ -2423,6 +2431,10 @@
     30.9498688,
     -95.9127773
   ],
+  "Management Miami, FL": [
+    26.0604823,
+    -80.1651378
+  ],
   "Manassas (KHEF), VA": [
     38.7210196,
     -77.5146284
@@ -2438,6 +2450,10 @@
   "Mansfield, MA": [
     42.0334326,
     -71.2189405
+  ],
+  "Maple, NC": [
+    36.414878,
+    -76.0040925
   ],
   "Marble Falls, TX": [
     30.5777511,
@@ -4161,6 +4177,7 @@
     -76.4743934
   ],
   "Townsend Heber City, UT": null,
+  "Traci Boyl Ukiah, CA": null,
   "Tracy, CA": [
     45.6735384,
     -66.6845417
