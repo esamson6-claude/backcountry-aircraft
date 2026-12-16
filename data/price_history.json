@@ -4813,6 +4813,12 @@
       "price": 79900
     }
   ],
+  "https://www.barnstormers.com/classified-2089219-1991-Kitfox-Model-2.html": [
+    {
+      "date": "2026-12-16",
+      "price": 40000
+    }
+  ],
   "https://www.controller.com/listing/for-sale/216621537/2014-aviat-husky-a-1c-200-piston-single-aircraft": [
     {
       "date": "2026-11-25",
@@ -8303,6 +8309,10 @@
     {
       "date": "2026-12-16",
       "price": 108677
+    },
+    {
+      "date": "2026-12-16",
+      "price": 108748
     }
   ],
   "https://www.controller.com/listing/for-sale/257741673/1979-cessna-u206g-stationair-piston-single-aircraft": [
@@ -9535,6 +9545,10 @@
     {
       "date": "2026-12-15",
       "price": 96000
+    },
+    {
+      "date": "2026-12-16",
+      "price": 93500
     }
   ],
   "https://www.controller.com/listing/for-sale/262351379/1967-cessna-172h-skyhawk-piston-single-aircraft": [
@@ -10713,6 +10727,10 @@
     {
       "date": "2026-12-02",
       "price": 62500
+    },
+    {
+      "date": "2026-12-16",
+      "price": 55000
     }
   ],
   "https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=BELLANCA&model=CITABRIA+7ECA&listing_id=2460124&s-type=aircraft": [
@@ -19093,6 +19111,10 @@
     {
       "date": "2026-06-05",
       "price": 324500
+    },
+    {
+      "date": "2026-12-16",
+      "price": 299500
     }
   ],
   "https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=CUBCRAFTERS&model=NXCUB&listing_id=2455586&s-type=aircraft": [
@@ -19369,6 +19391,12 @@
     {
       "date": "2026-09-22",
       "price": 175000
+    }
+  ],
+  "https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=KITFOX&model=II&listing_id=2462782&s-type=aircraft": [
+    {
+      "date": "2026-12-16",
+      "price": 40000
     }
   ],
   "https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=KITFOX&model=III&listing_id=2462779&s-type=aircraft": [
