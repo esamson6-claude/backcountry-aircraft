@@ -1,36 +1,56 @@
-# New listings — 2026-12-15
+# New listings — 2026-12-16
 
-16 new listings:
+26 new listings:
 
-- **2015 CubCrafters CC11-160 CARBON CUB SS** — $210,000 — 850 TT — Aviation LLC Caldwell, ID — _trade-a-plane_  
-  https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=CUBCRAFTERS&model=CC11-160+CARBON+CUB+SS&listing_id=2463403&s-type=aircraft
-- **1956 Cessna 180 180** — $189,000 — 2,380 TT — Placerville, California — _controller_  
-  https://www.controller.com/listing/for-sale/263356647/1956-cessna-180-piston-single-aircraft
-- **1979 Cessna 172 172RG CUTLASS** — $153,000 — 5600 TT — Pears Aviation Kissimmee, FL — _trade-a-plane_  
-  https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=CESSNA&model=172RG+CUTLASS&listing_id=2463393&s-type=aircraft
-- **1961 Cessna 172 172B SKYHAWK** — $55,000 — 5019 TT — Services LLC Maple, NC — _trade-a-plane_  
-  https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=CESSNA&model=172B+SKYHAWK&listing_id=2463417&s-type=aircraft
-- **2001 Cessna 172 172S SKYHAWK SP** — $248,000 — 16805 TT — FlightLogix LLC Cincinnati, OH — _trade-a-plane_  
-  https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=CESSNA&model=172S+SKYHAWK+SP&listing_id=2463203&s-type=aircraft
-- **1976 Cessna 172 172 SKYHAWK** — $295,000 — 1574 TT — Jesse McClintock Camarillo, CA — _trade-a-plane_  
-  https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=CESSNA&model=172+SKYHAWK&listing_id=2462425&s-type=aircraft
-- **1976 Cessna 172 172 SKYHAWK** — $129,000 — 9275 TT — Traci Boyl Ukiah, CA — _trade-a-plane_  
-  https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=CESSNA&model=172+SKYHAWK&listing_id=2463371&s-type=aircraft
-- **1998 Cessna 172 172S Skyhawk** — $289,000 — 6,269 TT — Ankeny, Iowa — _controller_  
-  https://www.controller.com/listing/for-sale/263362805/1998-cessna-172s-skyhawk-sp-piston-single-aircraft
-- **1967 Cessna 205/206/207 U206 Stationair** — $199,000 — 7,237 TT — Placerville, California — _controller_  
-  https://www.controller.com/listing/for-sale/263361823/1967-cessna-u206-stationair-piston-single-aircraft
-- **2026 Cessna 205/206/207 205/206/207** — price n/a — 75 — Arlington, TX — _vanbortel_  
-  https://www.vanbortel.com/cessnas-for-sale/2026-cessna-t206h-n552tm
-- **1956 Cessna 180 180** — $189,000 —  —  — _barnstormers_  
-  https://www.barnstormers.com/classified-2088907-1956-Cessna-180-Skywagon.html
-- **1980 Cessna 185 185** — $429,900 —  —  — _barnstormers_  
-  https://www.barnstormers.com/classified-2055121-Cessna-185-on-Amphib-Floats.html
-- **2020 Kitfox Kitfox** — $55,000 —  —  — _barnstormers_  
-  https://www.barnstormers.com/classified-2088778-Kitfox-Model-3.html
-- **? Aerobatic AcroSport 2** — price n/a —  —  — _barnstormers_  
-  https://www.barnstormers.com/adclick.php?type=featured_category_clicks&id=2083645&adtitle=AcroSport-2
-- **? Aerobatic Acrosport Ii** — price n/a —  —  — _barnstormers_  
-  https://www.barnstormers.com/classified-2035479-Acrosport-II.html
-- **1952 Aerobatic De Havilland Chipmunk** — $95,000 —  —  — _barnstormers_  
-  https://www.barnstormers.com/classified-2060125-1952-de-Havilland-Chipmunk.html
+- **2014 Aviat Husky HUSKY A-1C** — $357,900 — 390 TT — Pete Bowers Richland, MI — _trade-a-plane_  
+  https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=AVIAT&model=HUSKY+A-1C&listing_id=2456334&s-type=aircraft
+- **1975 American Champion Aerobatic DECATHLON 8KCAB** — $130,000 — 2445 TT — Marysville, CA — _trade-a-plane_  
+  https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=BELLANCA&model=DECATHLON+8KCAB&listing_id=2454727&s-type=aircraft
+- **1975 American Champion Aerobatic CITABRIA 7ECA** — $70,000 — 1875 TT — In The Hill, IL — _trade-a-plane_  
+  https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=BELLANCA&model=CITABRIA+7ECA&listing_id=2461559&s-type=aircraft
+- **1972 American Champion Aerobatic CITABRIA 7ECA** — $65,000 — 2982 TT — Vincent Russo Morgantown, WV — _trade-a-plane_  
+  https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=BELLANCA&model=CITABRIA+7ECA&listing_id=2452743&s-type=aircraft
+- **1979 American Champion Aerobatic CITABRIA 7GCBC** — $105,000 — 3365 TT —  — _trade-a-plane_  
+  https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=BELLANCA&model=CITABRIA+7GCBC&listing_id=2459016&s-type=aircraft
+- **1975 American Champion Aerobatic CITABRIA 7GCBC** — $45,600 — 2600 TT —  — _trade-a-plane_  
+  https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=BELLANCA&model=CITABRIA+7GCBC&listing_id=2463202&s-type=aircraft
+- **1975 American Champion Aerobatic CITABRIA 7ECA** — $62,500 — 1717 TT — Dee Mears Newport, AR — _trade-a-plane_  
+  https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=BELLANCA&model=CITABRIA+7ECA&listing_id=2458777&s-type=aircraft
+- **1975 American Champion Aerobatic DECATHLON 8KCAB** — price n/a — 1385 TT —  — _trade-a-plane_  
+  https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=BELLANCA&model=DECATHLON+8KCAB&listing_id=2460398&s-type=aircraft
+- **1978 Cessna 180 180K** — $325,000 — 530 TT — Stevensville, MT — _trade-a-plane_  
+  https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=CESSNA&model=180K&listing_id=2463231&s-type=aircraft
+- **1956 Cessna 180 180 SKYWAGON** — $189,000 — 2380 TT — LLC Placerville, CA — _trade-a-plane_  
+  https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=CESSNA&model=180+SKYWAGON&listing_id=2463452&s-type=aircraft
+- **1977 Cessna 172 R172K HAWK XP** — $159,000 — 3027 TT — West New Cumberland, PA — _trade-a-plane_  
+  https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=CESSNA&model=R172K+HAWK+XP&listing_id=2463214&s-type=aircraft
+- **1963 Cessna 172 172D SKYHAWK** — price n/a — 3948 TT — Gordon Ramsay Southbridge, MA — _trade-a-plane_  
+  https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=CESSNA&model=172D+SKYHAWK&listing_id=2463444&s-type=aircraft
+- **2005 Cessna 205/206/207 T206H STATIONAIR** — price n/a — 1931 TT — Inc Arlington, TX — _trade-a-plane_  
+  https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=CESSNA&model=T206H+STATIONAIR&listing_id=2457685&s-type=aircraft
+- **1968 Cessna 205/206/207 U206C** — $150,000 — 3400 TT — LLC Placerville, CA — _trade-a-plane_  
+  https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=CESSNA&model=U206C&listing_id=2463455&s-type=aircraft
+- **1967 Cessna 205/206/207 U206** — $235,000 — 7237 TT — LLC Placerville, CA — _trade-a-plane_  
+  https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=CESSNA&model=U206&listing_id=2463453&s-type=aircraft
+- **2026 Cessna 205/206/207 T206H STATIONAIR** — price n/a — 75 TT — Inc Arlington, TX — _trade-a-plane_  
+  https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=CESSNA&model=T206H+STATIONAIR&listing_id=2463449&s-type=aircraft
+- **1968 Cessna 205/206/207 U206 Stationair** — $150,000 — 3,400 TT — Placerville, California — _controller_  
+  https://www.controller.com/listing/for-sale/263389215/1968-cessna-u206-stationair-piston-single-aircraft
+- **1963 Cessna 172 172** — $79,900 —  —  — _barnstormers_  
+  https://www.barnstormers.com/classified-2089144-1963-Cessna-172D-Skyhawk.html
+- **1956 Cessna 180 180** — price n/a —  —  — _barnstormers_  
+  https://www.barnstormers.com/classified-1951896-C-180-straight-vertical-stablz.html
+- **1976 Cessna 180 180** — price n/a —  —  — _barnstormers_  
+  https://www.barnstormers.com/classified-2089045-Cessna-180-with--50-pponk.html
+- **1968 Cessna 205/206/207 206** — $150,000 —  —  — _barnstormers_  
+  https://www.barnstormers.com/classified-2089115-1968-Cessna-U206C-Stationair.html
+- **? CubCrafters CubCrafters** — $365,000 —  —  — _barnstormers_  
+  https://www.barnstormers.com/classified-2079005-cubcrafters-EX3.html
+- **2005 Glasair Sportsman 2+2 Sportsman 2+2** — $200,000 —  —  — _barnstormers_  
+  https://www.barnstormers.com/classified-2089109-2005-Glasair-III---TT352hrs.html
+- **2010 Kitfox Kitfox** — price n/a —  —  — _barnstormers_  
+  https://www.barnstormers.com/adclick.php?type=featured_category_clicks&id=2041003&adtitle=2010-Kitfox-Super-Sport-7
+- **? Maule Maule** — price n/a —  —  — _barnstormers_  
+  https://www.barnstormers.com/classified-2048407-Maule-Spinners-and-Bulkheads.html
+- **? Stearman Stearman** — $24,500 —  —  — _barnstormers_  
+  https://www.barnstormers.com/classified-2051661-STEARMAN-PROJECT-WITH-ENGINE.html
