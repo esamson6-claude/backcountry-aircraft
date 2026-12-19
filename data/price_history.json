@@ -583,6 +583,12 @@
       "price": 73500
     }
   ],
+  "https://www.aerotrader.com/listing/1964-Cessna-172E+SKYHAWK-5043552774": [
+    {
+      "date": "2026-12-19",
+      "price": 85000
+    }
+  ],
   "https://www.aerotrader.com/listing/1965-Cessna-172+SKYHAWK-5041451604": [
     {
       "date": "2026-07-23",
@@ -639,6 +645,12 @@
     {
       "date": "2026-11-30",
       "price": 104900
+    }
+  ],
+  "https://www.aerotrader.com/listing/1968-Cessna-172I+SKYHAWK-5043552782": [
+    {
+      "date": "2026-12-19",
+      "price": 79000
     }
   ],
   "https://www.aerotrader.com/listing/1969-Cessna-172+SKYHAWK-5041247857": [
@@ -825,6 +837,12 @@
     {
       "date": "2026-11-05",
       "price": 265000
+    }
+  ],
+  "https://www.aerotrader.com/listing/1999-Cessna-172R+SKYHAWK-5043550970": [
+    {
+      "date": "2026-12-19",
+      "price": 190000
     }
   ],
   "https://www.aerotrader.com/listing/2000-Cessna-172S+SKYHAWK+SP-5043284641": [
@@ -2647,6 +2665,10 @@
     {
       "date": "2026-10-19",
       "price": 128500
+    },
+    {
+      "date": "2026-12-19",
+      "price": 125000
     }
   ],
   "https://www.barnstormers.com/classified-2068608-Starduster-SA-100.html": [
@@ -4715,6 +4737,10 @@
     {
       "date": "2026-12-11",
       "price": 26500
+    },
+    {
+      "date": "2026-12-19",
+      "price": 29750
     }
   ],
   "https://www.barnstormers.com/classified-2088277-Cessna-206.html": [
@@ -4875,6 +4901,30 @@
     {
       "date": "2026-12-18",
       "price": 8000
+    }
+  ],
+  "https://www.barnstormers.com/classified-2089797-2007-Bearhawk-4-Place.html": [
+    {
+      "date": "2026-12-19",
+      "price": 195000
+    }
+  ],
+  "https://www.barnstormers.com/classified-2089925-Cessna-172-elevators-PERFECT.html": [
+    {
+      "date": "2026-12-19",
+      "price": 1600
+    }
+  ],
+  "https://www.barnstormers.com/classified-2089926-Cessna-172-Rudder-0531006-81.html": [
+    {
+      "date": "2026-12-19",
+      "price": 1500
+    }
+  ],
+  "https://www.barnstormers.com/classified-2089927-Cessna-172-horizontal-stab.html": [
+    {
+      "date": "2026-12-19",
+      "price": 3000
     }
   ],
   "https://www.controller.com/listing/for-sale/216621537/2014-aviat-husky-a-1c-200-piston-single-aircraft": [
@@ -8383,6 +8433,10 @@
     {
       "date": "2026-12-18",
       "price": 108725
+    },
+    {
+      "date": "2026-12-19",
+      "price": 108080
     }
   ],
   "https://www.controller.com/listing/for-sale/257741673/1979-cessna-u206g-stationair-piston-single-aircraft": [
@@ -12183,6 +12237,12 @@
       "price": 119500
     }
   ],
+  "https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=CESSNA&model=172+HAWK+XP+II&listing_id=2463554&s-type=aircraft": [
+    {
+      "date": "2026-12-19",
+      "price": 49999
+    }
+  ],
   "https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=CESSNA&model=172+HAWK+XP-R172&listing_id=2449943&s-type=aircraft": [
     {
       "date": "2026-05-31",
@@ -14939,6 +14999,12 @@
       "price": 149900
     }
   ],
+  "https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=CESSNA&model=172M+SKYHAWK&listing_id=2463464&s-type=aircraft": [
+    {
+      "date": "2026-12-19",
+      "price": 145000
+    }
+  ],
   "https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=CESSNA&model=172N+SKYHAWK&listing_id=2434774&s-type=aircraft": [
     {
       "date": "2026-05-31",
@@ -17413,6 +17479,10 @@
     {
       "date": "2026-12-09",
       "price": 325000
+    },
+    {
+      "date": "2026-12-19",
+      "price": 375000
     }
   ],
   "https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=CESSNA&model=195&listing_id=2456420&s-type=aircraft": [
@@ -18799,6 +18869,12 @@
       "price": 279000
     }
   ],
+  "https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=CUBCRAFTERS&model=CARBON+CUB+FX-2&listing_id=2463558&s-type=aircraft": [
+    {
+      "date": "2026-12-19",
+      "price": 265000
+    }
+  ],
   "https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=CUBCRAFTERS&model=CARBON+CUB+FX-3&listing_id=2445121&s-type=aircraft": [
     {
       "date": "2026-08-21",
@@ -19581,6 +19657,10 @@
     {
       "date": "2026-12-16",
       "price": 40000
+    },
+    {
+      "date": "2026-12-19",
+      "price": 39900
     }
   ],
   "https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=KITFOX&model=III&listing_id=2462779&s-type=aircraft": [
