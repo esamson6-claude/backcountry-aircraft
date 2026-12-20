@@ -849,6 +849,10 @@
     {
       "date": "2026-12-05",
       "price": 265000
+    },
+    {
+      "date": "2026-12-20",
+      "price": 245000
     }
   ],
   "https://www.aerotrader.com/listing/2001-Cessna-172S+SKYHAWK+SP-5039918707": [
@@ -863,6 +867,10 @@
     {
       "date": "2026-12-04",
       "price": 275000
+    },
+    {
+      "date": "2026-12-20",
+      "price": 245000
     }
   ],
   "https://www.aerotrader.com/listing/2010-American+Champion-7-GCBC+EXPLORER-5041858817": [
@@ -4529,6 +4537,10 @@
     {
       "date": "2026-12-07",
       "price": 66000
+    },
+    {
+      "date": "2026-12-20",
+      "price": 65000
     }
   ],
   "https://www.barnstormers.com/classified-2084820-1978-Cessna-172N-Skyhawk-180HP.html": [
@@ -4837,6 +4849,12 @@
       "price": 189000
     }
   ],
+  "https://www.barnstormers.com/classified-2089067-1958-DHC-2-Beaver-EDO-4930s.html": [
+    {
+      "date": "2026-12-20",
+      "price": 579700
+    }
+  ],
   "https://www.barnstormers.com/classified-2089109-2005-Glasair-III---TT352hrs.html": [
     {
       "date": "2026-12-16",
@@ -4925,6 +4943,12 @@
     {
       "date": "2026-12-19",
       "price": 3000
+    }
+  ],
+  "https://www.barnstormers.com/classified-2090020-2023-CubCrafters-EX-3.html": [
+    {
+      "date": "2026-12-20",
+      "price": 368000
     }
   ],
   "https://www.controller.com/listing/for-sale/216621537/2014-aviat-husky-a-1c-200-piston-single-aircraft": [
@@ -8437,6 +8461,10 @@
     {
       "date": "2026-12-19",
       "price": 108080
+    },
+    {
+      "date": "2026-12-20",
+      "price": 108029
     }
   ],
   "https://www.controller.com/listing/for-sale/257741673/1979-cessna-u206g-stationair-piston-single-aircraft": [
@@ -9871,6 +9899,12 @@
     {
       "date": "2026-12-18",
       "price": 271700
+    }
+  ],
+  "https://www.controller.com/listing/for-sale/263520133/2000-cessna-206h-stationair-piston-single-aircraft": [
+    {
+      "date": "2026-12-20",
+      "price": 325000
     }
   ],
   "https://www.controller.com/listing/for-sale/34106583/2022-american-champion-8-gcbc-denali-scout-piston-single-aircraft": [
@@ -16517,6 +16551,12 @@
       "price": 329000
     }
   ],
+  "https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=CESSNA&model=172S+SKYHAWK+SP&listing_id=2463520&s-type=aircraft": [
+    {
+      "date": "2026-12-20",
+      "price": 295000
+    }
+  ],
   "https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=CESSNA&model=172S+SKYHAWK+SP&listing_id=2463521&s-type=aircraft": [
     {
       "date": "2026-12-18",
@@ -18393,6 +18433,10 @@
     {
       "date": "2026-11-27",
       "price": 574900
+    },
+    {
+      "date": "2026-12-20",
+      "price": 549000
     }
   ],
   "https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=CESSNA&model=T206H+STATIONAIR&listing_id=2462198&s-type=aircraft": [
@@ -18849,6 +18893,12 @@
     {
       "date": "2026-12-07",
       "price": 367500
+    }
+  ],
+  "https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=CUBCRAFTERS&model=CARBON+CUB+EX-3&listing_id=2463572&s-type=aircraft": [
+    {
+      "date": "2026-12-20",
+      "price": 368000
     }
   ],
   "https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=CUBCRAFTERS&model=CARBON+CUB+EX2&listing_id=2456225&s-type=aircraft": [
