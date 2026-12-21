@@ -4413,6 +4413,12 @@
       "price": 269000
     }
   ],
+  "https://www.barnstormers.com/classified-2083406-1946-Aeronca-Chief-N9758E.html": [
+    {
+      "date": "2026-12-21",
+      "price": 27500
+    }
+  ],
   "https://www.barnstormers.com/classified-2083406-1946-Aeronca-Chief.html": [
     {
       "date": "2026-11-13",
@@ -4949,6 +4955,30 @@
     {
       "date": "2026-12-20",
       "price": 368000
+    }
+  ],
+  "https://www.barnstormers.com/classified-2090184-Citabria-kcab-fuselage.html": [
+    {
+      "date": "2026-12-21",
+      "price": 1500
+    }
+  ],
+  "https://www.barnstormers.com/classified-2090212-Helio-HT-295-(N808BD).html": [
+    {
+      "date": "2026-12-21",
+      "price": 250000
+    }
+  ],
+  "https://www.barnstormers.com/classified-2090216-1967-Helio-Courier-(XB-EHS)-1.html": [
+    {
+      "date": "2026-12-21",
+      "price": 180000
+    }
+  ],
+  "https://www.barnstormers.com/classified-2090270-2003-Maule-MXT-7-180.html": [
+    {
+      "date": "2026-12-21",
+      "price": 192000
     }
   ],
   "https://www.controller.com/listing/for-sale/216621537/2014-aviat-husky-a-1c-200-piston-single-aircraft": [
@@ -8465,6 +8495,10 @@
     {
       "date": "2026-12-20",
       "price": 108029
+    },
+    {
+      "date": "2026-12-21",
+      "price": 108160
     }
   ],
   "https://www.controller.com/listing/for-sale/257741673/1979-cessna-u206g-stationair-piston-single-aircraft": [
@@ -10837,6 +10871,12 @@
       "price": 379000
     }
   ],
+  "https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=AVIAT&model=HUSKY+A-1C&listing_id=2461914&s-type=aircraft": [
+    {
+      "date": "2026-12-21",
+      "price": 420000
+    }
+  ],
   "https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=AVIAT&model=HUSKY+A-1C&listing_id=2461915&s-type=aircraft": [
     {
       "date": "2026-10-28",
@@ -12649,6 +12689,10 @@
     {
       "date": "2026-11-25",
       "price": 119900
+    },
+    {
+      "date": "2026-12-21",
+      "price": 129900
     }
   ],
   "https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=CESSNA&model=172+SKYHAWK&listing_id=2462425&s-type=aircraft": [
@@ -17671,6 +17715,12 @@
       "price": 271700
     }
   ],
+  "https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=CESSNA&model=206+STATIONAIR&listing_id=2463592&s-type=aircraft": [
+    {
+      "date": "2026-12-21",
+      "price": 235000
+    }
+  ],
   "https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=CESSNA&model=206G+STATIONAIR&listing_id=2441493&s-type=aircraft": [
     {
       "date": "2026-05-31",
@@ -20011,6 +20061,12 @@
     {
       "date": "2026-05-30",
       "price": 219500
+    }
+  ],
+  "https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=MAULE&model=M-7-260B&listing_id=2463585&s-type=aircraft": [
+    {
+      "date": "2026-12-21",
+      "price": 235000
     }
   ],
   "https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=MAULE&model=M-7-260C&listing_id=2426032&s-type=aircraft": [

@@ -1,30 +1,40 @@
-# New listings — 2026-12-20
+# New listings — 2026-12-21
 
-13 new listings:
+18 new listings:
 
-- **2024 Aviat Husky Husky A-1C-200** — $480,000 —  —  — _aviat_  
-  https://aviataircraft.com/husky-aircraft-used-inventory/#N52RF
-- **2023 CubCrafters CARBON CUB EX-3** — $368,000 — 750 TT — Klinglesmith Grand Junction, CO — _trade-a-plane_  
-  https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=CUBCRAFTERS&model=CARBON+CUB+EX-3&listing_id=2463572&s-type=aircraft
-- **2006 Cessna 172 172S SKYHAWK SP** — $295,000 — 11712 TT — Air Aviation Oxnard, CA — _trade-a-plane_  
-  https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=CESSNA&model=172S+SKYHAWK+SP&listing_id=2463520&s-type=aircraft
-- **2000 Cessna 205/206/207 206H Stationair** — $325,000 — 1,450 TT — Long Beach, California — _controller_  
-  https://www.controller.com/listing/for-sale/263520133/2000-cessna-206h-stationair-piston-single-aircraft
-- **2000 Cessna 172 172** — $245,000 — 10 TTSN — TX — _aerotrader_  
-  https://www.aerotrader.com/listing/2000-Cessna-172S+SKYHAWK+SP-5043284641
-- **2001 Cessna 172 172** — $245,000 — 12,200 TTSN — Pampa, TX — _aerotrader_  
-  https://www.aerotrader.com/listing/2001-Cessna-172S+SKYHAWK+SP-5039918707
-- **1999 Cessna 172 172** — $265,000 — 8500 TT — Goodyear, AZ — _aerotrader_  
-  https://www.aerotrader.com/listing/1999-Cessna-172-5042888777
-- **1980 Cessna 172 172** — price n/a —  — East Peoria, IL — _aerotrader_  
-  https://www.aerotrader.com/listing/1980-Cessna-172RG+CUTLASS-5043323997
-- **2023 CubCrafters CubCrafters** — $368,000 —  —  — _barnstormers_  
-  https://www.barnstormers.com/classified-2090020-2023-CubCrafters-EX-3.html
-- **1958 DHC-2 Beaver DHC-2 Beaver** — $579,700 —  —  — _barnstormers_  
-  https://www.barnstormers.com/classified-2089067-1958-DHC-2-Beaver-EDO-4930s.html
-- **2010 Kitfox Kitfox** — price n/a —  —  — _barnstormers_  
-  https://www.barnstormers.com/adclick.php?type=featured_category_clicks&id=2055689&adtitle=2010-Kitfox-7-SS
-- **? Stearman Stearman** — $100 —  —  — _barnstormers_  
-  https://www.barnstormers.com/classified-2079096-Stearman-B-13-2-lever-quadrant.html
-- **2022 Aerobatic Dr-107 One Design – 2022** — $99,000 —  —  — _barnstormers_  
-  https://www.barnstormers.com/classified-2010267-DR-107-One-Design-–-2022.html
+- **2024 Aviat Husky HUSKY A-1C** — $420,000 — 201 TT — Bruce Freeman Melfa, VA — _trade-a-plane_  
+  https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=AVIAT&model=HUSKY+A-1C&listing_id=2461914&s-type=aircraft
+- **2001 Maule M-7-260B** — $235,000 — 1365 TT — Spencer Queen Creek, AZ — _trade-a-plane_  
+  https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=MAULE&model=M-7-260B&listing_id=2463585&s-type=aircraft
+- **2009 Maule M-7-260C** — $349,900 — 864 TT — Sky Aircraft Fargo, ND — _trade-a-plane_  
+  https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=MAULE&model=M-7-260C&listing_id=2462407&s-type=aircraft
+- **1946 American Champion American Champion** — $27,500 —  —  — _barnstormers_  
+  https://www.barnstormers.com/classified-2083406-1946-Aeronca-Chief-N9758E.html
+- **? American Champion Aerobatic Citabria Kcab Fuselage** — $1,500 —  —  — _barnstormers_  
+  https://www.barnstormers.com/classified-2090184-Citabria-kcab-fuselage.html
+- **1973 Cessna 172 172 SKYHAWK** — $149,999 — 4462 TT — Mu Meng Mattoon, IL — _trade-a-plane_  
+  https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=CESSNA&model=172+SKYHAWK&listing_id=2454090&s-type=aircraft
+- **2002 Cessna 172 172S SKYHAWK SP** — $319,500 — 1698 TT — Wisconsin Aviation Watertown, WI — _trade-a-plane_  
+  https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=CESSNA&model=172S+SKYHAWK+SP&listing_id=2451496&s-type=aircraft
+- **1985 Cessna 172 172RG CUTLASS** — $109,000 — 8800 TT — Helms Mt Washington, NH — _trade-a-plane_  
+  https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=CESSNA&model=172RG+CUTLASS&listing_id=2459207&s-type=aircraft
+- **1966 Cessna 172 172 SKYHAWK** — $129,900 — 2686 TT — Sky Aircraft Fargo, ND — _trade-a-plane_  
+  https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=CESSNA&model=172+SKYHAWK&listing_id=2462413&s-type=aircraft
+- **1968 Cessna 205/206/207 206 STATIONAIR** — $235,000 — 6103 TT — Coastal Flight Trenton, ME — _trade-a-plane_  
+  https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=CESSNA&model=206+STATIONAIR&listing_id=2463592&s-type=aircraft
+- **1965 Cessna 205/206/207 P206 SUPER SKYLANE** — $284,000 — 7540 TT — Broker Boulder City, NV — _trade-a-plane_  
+  https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=CESSNA&model=P206+SUPER+SKYLANE&listing_id=2460432&s-type=aircraft
+- **1979 Cessna 205/206/207 206 Turbine** — price n/a — 1,750 TT — Brainerd, Minnesota — _controller_  
+  https://www.controller.com/listing/for-sale/256748403/1979-cessna-206-turbine-turbine-amphibious-slash-floatplanes
+- **1966 Cessna 172 172** — $92,500 —  —  — _barnstormers_  
+  https://www.barnstormers.com/classified-2053480-1966-Cessna-172-G.html
+- **1967 Helio Courier Helio Courier** — $180,000 —  —  — _barnstormers_  
+  https://www.barnstormers.com/classified-2090216-1967-Helio-Courier-(XB-EHS)-1.html
+- **? Helio Courier Helio Courier** — $250,000 —  —  — _barnstormers_  
+  https://www.barnstormers.com/classified-2090212-Helio-HT-295-(N808BD).html
+- **? Kitfox Kitfox** — $5,000 —  —  — _barnstormers_  
+  https://www.barnstormers.com/classified-2009204-Kitfox-Lite-Project-OBO.html
+- **2003 Maule Maule** — $192,000 —  —  — _barnstormers_  
+  https://www.barnstormers.com/classified-2090270-2003-Maule-MXT-7-180.html
+- **1956 Aerobatic De Havilland Chipmunk** — $98,000 —  —  — _barnstormers_  
+  https://www.barnstormers.com/classified-2068395-1956-De-Havilland-Chipmunk.html
