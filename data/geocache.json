@@ -215,6 +215,10 @@
   "Auckland, North Island, New Zealand": null,
   "Auctions Santa Monica, CA": null,
   "Audio Panel, PS": null,
+  "Aurora, CO": [
+    39.7401441,
+    -104.8733376
+  ],
   "Aurora, OR": [
     45.2310497,
     -122.755035
@@ -4052,6 +4056,7 @@
     37.9577016,
     -121.290779
   ],
+  "Stoianovici Palm Desert, CA": null,
   "Stoskopf El Dorado, KS": null,
   "Stow, MA": [
     42.4365949,

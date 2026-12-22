@@ -707,6 +707,12 @@
       "price": 265000
     }
   ],
+  "https://www.aerotrader.com/listing/1974-Cessna-172-5043581216": [
+    {
+      "date": "2026-12-22",
+      "price": 125000
+    }
+  ],
   "https://www.aerotrader.com/listing/1974-Cessna-172M+SKYHAWK-5040117637": [
     {
       "date": "2026-06-17",
@@ -4981,6 +4987,42 @@
       "price": 192000
     }
   ],
+  "https://www.barnstormers.com/classified-2090315-1972-Bellanca-Decathlon-8KCAB.html": [
+    {
+      "date": "2026-12-22",
+      "price": 149000
+    }
+  ],
+  "https://www.barnstormers.com/classified-2090333-Murphy-Super-Rebel.html": [
+    {
+      "date": "2026-12-22",
+      "price": 65000
+    }
+  ],
+  "https://www.barnstormers.com/classified-2090337-2015-Experimental-Super-Cub.html": [
+    {
+      "date": "2026-12-22",
+      "price": 150000
+    }
+  ],
+  "https://www.barnstormers.com/classified-2090350-Cessna-205.html": [
+    {
+      "date": "2026-12-22",
+      "price": 175000
+    }
+  ],
+  "https://www.barnstormers.com/classified-2090359-Yak-52.html": [
+    {
+      "date": "2026-12-22",
+      "price": 65000
+    }
+  ],
+  "https://www.barnstormers.com/classified-2090387-1969-Cessna-P206D-Stationair.html": [
+    {
+      "date": "2026-12-22",
+      "price": 355000
+    }
+  ],
   "https://www.controller.com/listing/for-sale/216621537/2014-aviat-husky-a-1c-200-piston-single-aircraft": [
     {
       "date": "2026-11-25",
@@ -6337,6 +6379,10 @@
     {
       "date": "2026-07-12",
       "price": 339000
+    },
+    {
+      "date": "2026-12-22",
+      "price": 299000
     }
   ],
   "https://www.controller.com/listing/for-sale/252674897/1966-cessna-180-piston-single-aircraft": [
@@ -8499,6 +8545,10 @@
     {
       "date": "2026-12-21",
       "price": 108160
+    },
+    {
+      "date": "2026-12-22",
+      "price": 108219
     }
   ],
   "https://www.controller.com/listing/for-sale/257741673/1979-cessna-u206g-stationair-piston-single-aircraft": [
@@ -8873,6 +8923,10 @@
     {
       "date": "2026-12-18",
       "price": 198000
+    },
+    {
+      "date": "2026-12-22",
+      "price": 189900
     }
   ],
   "https://www.controller.com/listing/for-sale/259029603/1979-cessna-172rg-cutlass-piston-single-aircraft": [
@@ -9797,6 +9851,10 @@
     {
       "date": "2026-11-21",
       "price": 279900
+    },
+    {
+      "date": "2026-12-22",
+      "price": 265000
     }
   ],
   "https://www.controller.com/listing/for-sale/262649595/1952-cessna-170b-piston-single-aircraft": [
@@ -9939,6 +9997,12 @@
     {
       "date": "2026-12-20",
       "price": 325000
+    }
+  ],
+  "https://www.controller.com/listing/for-sale/263562287/1969-cessna-p206-super-skylane-piston-amphibious-slash-floatplanes": [
+    {
+      "date": "2026-12-22",
+      "price": 355000
     }
   ],
   "https://www.controller.com/listing/for-sale/34106583/2022-american-champion-8-gcbc-denali-scout-piston-single-aircraft": [
@@ -10803,6 +10867,10 @@
     {
       "date": "2026-11-23",
       "price": 357900
+    },
+    {
+      "date": "2026-12-22",
+      "price": 357600
     }
   ],
   "https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=AVIAT&model=HUSKY+A-1C&listing_id=2456510&s-type=aircraft": [
@@ -11443,6 +11511,10 @@
     {
       "date": "2026-07-15",
       "price": 339000
+    },
+    {
+      "date": "2026-12-22",
+      "price": 299000
     }
   ],
   "https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=CESSNA&model=170B&listing_id=2455764&s-type=aircraft": [
@@ -13637,6 +13709,10 @@
     {
       "date": "2026-12-17",
       "price": 100000
+    },
+    {
+      "date": "2026-12-22",
+      "price": 90000
     }
   ],
   "https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=CESSNA&model=172G+SKYHAWK&listing_id=2462454&s-type=aircraft": [
@@ -15063,6 +15139,10 @@
     {
       "date": "2026-12-02",
       "price": 89000
+    },
+    {
+      "date": "2026-12-22",
+      "price": 62000
     }
   ],
   "https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=CESSNA&model=172M+SKYHAWK&listing_id=2463092&s-type=aircraft": [
@@ -15963,6 +16043,10 @@
     {
       "date": "2026-10-01",
       "price": 325000
+    },
+    {
+      "date": "2026-12-22",
+      "price": 315000
     }
   ],
   "https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=CESSNA&model=172R+SKYHAWK&listing_id=2461348&s-type=aircraft": [
@@ -16257,6 +16341,12 @@
     {
       "date": "2026-12-15",
       "price": 153000
+    }
+  ],
+  "https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=CESSNA&model=172RG+CUTLASS&listing_id=2463595&s-type=aircraft": [
+    {
+      "date": "2026-12-22",
+      "price": 150000
     }
   ],
   "https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=CESSNA&model=172S+SKYHAWK+SP&listing_id=2413795&s-type=aircraft": [
@@ -19283,6 +19373,10 @@
     {
       "date": "2026-11-21",
       "price": 279900
+    },
+    {
+      "date": "2026-12-22",
+      "price": 265000
     }
   ],
   "https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=CUBCRAFTERS&model=CC11-160+CARBON+CUB+SS&listing_id=2462819&s-type=aircraft": [
