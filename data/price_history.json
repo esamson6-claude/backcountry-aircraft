@@ -4357,6 +4357,10 @@
     {
       "date": "2026-11-30",
       "price": 60000
+    },
+    {
+      "date": "2026-12-25",
+      "price": 58000
     }
   ],
   "https://www.barnstormers.com/classified-2082756-Zenith-CH750-STOL.html": [
@@ -8589,6 +8593,10 @@
     {
       "date": "2026-12-24",
       "price": 108231
+    },
+    {
+      "date": "2026-12-25",
+      "price": 108451
     }
   ],
   "https://www.controller.com/listing/for-sale/257741673/1979-cessna-u206g-stationair-piston-single-aircraft": [
@@ -9671,6 +9679,12 @@
       "price": 535000
     }
   ],
+  "https://www.controller.com/listing/for-sale/261711895/1982-cessna-172p-skyhawk-piston-single-aircraft": [
+    {
+      "date": "2026-12-25",
+      "price": 149900
+    }
+  ],
   "https://www.controller.com/listing/for-sale/261802037/1974-cessna-172m-skyhawk-piston-single-aircraft": [
     {
       "date": "2026-10-30",
@@ -10051,6 +10065,12 @@
     {
       "date": "2026-12-16",
       "price": 150000
+    }
+  ],
+  "https://www.controller.com/listing/for-sale/263443991/2005-cessna-172s-skyhawk-sp-piston-single-aircraft": [
+    {
+      "date": "2026-12-25",
+      "price": 215000
     }
   ],
   "https://www.controller.com/listing/for-sale/263474123/1968-cessna-p206-super-skylane-piston-single-aircraft": [
@@ -12547,6 +12567,10 @@
     {
       "date": "2026-12-03",
       "price": 120500
+    },
+    {
+      "date": "2026-12-25",
+      "price": 115900
     }
   ],
   "https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=CESSNA&model=172+SKYHAWK&listing_id=2442221&s-type=aircraft": [
@@ -17713,6 +17737,10 @@
     {
       "date": "2026-10-13",
       "price": 395000
+    },
+    {
+      "date": "2026-12-25",
+      "price": 385000
     }
   ],
   "https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=CESSNA&model=185F&listing_id=2460918&s-type=aircraft": [
@@ -19159,6 +19187,10 @@
     {
       "date": "2026-12-07",
       "price": 367500
+    },
+    {
+      "date": "2026-12-25",
+      "price": 363000
     }
   ],
   "https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=CUBCRAFTERS&model=CARBON+CUB+EX-3&listing_id=2463572&s-type=aircraft": [
