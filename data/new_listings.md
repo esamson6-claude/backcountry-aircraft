@@ -1,14 +1,10 @@
-# New listings — 2026-12-26
+# New listings — 2026-12-27
 
-5 new listings:
+3 new listings:
 
-- **1978 American Champion Aerobatic Citabria 7GCBC Project** — price n/a —  —  — _barnstormers_  
-  https://www.barnstormers.com/adclick.php?type=featured_category_clicks&id=2090891&adtitle=1978-Citabria-7GCBC-Project
-- **1969 Cessna 172 172K SKYHAWK** — $138,000 — 8541 TTAF — River Falls, WI — _trade-a-plane_  
-  https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=CESSNA&model=172K+SKYHAWK&listing_id=2463678&s-type=aircraft
-- **1958 Cessna 172 172** — $55,000 —  —  — _barnstormers_  
-  https://www.barnstormers.com/classified-2080934-1958-Cessna-172.html
-- **1966 Cessna 172 172** — $87,000 —  —  — _barnstormers_  
-  https://www.barnstormers.com/classified-2090850-CESSNA-172.html
-- **1963 Cessna 172 172** — $79,900 —  —  — _barnstormers_  
-  https://www.barnstormers.com/classified-2089144-1963-Cessna-172D-Skyhawk.html
+- **2001 Cessna 172 172S SKYHAWK SP** — $95 — 6906 TT — LLC Fernandina Beach, FL — _trade-a-plane_  
+  https://www.trade-a-plane.com/search?category_level1=Single+Engine+Piston&make=CESSNA&model=172S+SKYHAWK+SP&listing_id=2461833&s-type=aircraft
+- **1968 Cessna 172 172** — $79,000 —  — Taylor, TX — _aerotrader_  
+  https://www.aerotrader.com/listing/1968-Cessna-172I+SKYHAWK-5043552782
+- **2000 Cessna 172 172** — $245,000 —  —  — _barnstormers_  
+  https://www.barnstormers.com/classified-2054508-Cessna-172.html
